@@ -10,7 +10,7 @@ Examples of how to use the package:
 2. `python jmeter_cloud --tplan /User/kirtiman/jmeter/abcd.jmx --k /User/kirtiman/test.pem`
 
 ## Arguments
-| <p align="center">Sr. No.</p> | <p align="center">Arg Name</p> | <p align="center">Arg Short Flags</p> | <p align="center">Description</p> | <p align="center">Required</p> | <p align="center">Default</p> |
+| Sr. No. | Arg Name | Arg Short Flags | Description | Required | Default |
 | :-----: | :------: | :-------------: | :---------: | :------: | :-----: |
 | 1. | Testplan | --tplan | path to (.jmx) testplan | Yes | None |
 | 2. | Key | --k | path to (.pem) key pair used to create EC2 instance | Yes | None |
